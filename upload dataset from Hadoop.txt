@@ -1,0 +1,35 @@
+upload dataset from Hadoop 
+show
+schema 
+count of rows
+columns dictionary
+filtering columns 
+show 
+print null values 
+filtering column ParameterName by nitrogen and phosphorus
+show 
+print nulls values 
+convert Sampledate to date
+show 
+count rows 
+print schema 
+convert to pandas 
+dataframe describe  
+sort values by date 
+histogram 
+dataframe splited by nitrogen and phosphorus 
+boxplot for each nutrients 
+scatter plot for each nutrients 
+trend graph for each nutrients 
+dataframe head
+check unique values for ParamenterName 
+rename columns 
+fill null values for text_result 
+reset the pandas dataframe index
+pandas dataframe head 
+padas dataframe shape 
+open and create connection to MySQL 
+upload data from pandas to MySQL 
+close MySQL connection  
+
+
